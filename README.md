@@ -1,12 +1,62 @@
+<div align="center">
+
+![새봄시 순찰 실험실 Banner](./docs/assets/banner.svg)
+
 # 새봄시 순찰 실험실
 
-**지도를 읽고, 근거를 모으고, 순찰차 10대의 배치를 비교하는 수업용 웹 앱입니다.**
+**지도와 지역 데이터를 읽고 순찰차 10대의 배치를 비교·토의하는 사회과 탐구 웹 앱**  
+*Civic Data Literacy & Patrol Dispatch Simulation Lab for Social Studies*
 
-가상 도시 새봄시의 도움 요청·인구·시설·주민 이야기를 겹쳐 관찰합니다. 도로 위에 순찰차를 배치하면 전담 구역과 순찰 코스가 만들어지고, 같은 일주일의 요청으로 출동·대기·지원·복귀 과정을 비교할 수 있습니다.
+![React](https://img.shields.io/badge/React-19_Vite_7-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Verify](https://img.shields.io/badge/Verify-40_Checks_Passed-059669?style=flat-square) ![Social](https://img.shields.io/badge/Social-데이터_기반_토의수업-0F766E?style=flat-square) [![License: MIT](https://img.shields.io/badge/License-MIT-0F766E?style=flat-square)](./LICENSE) [![Live Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-0F766E?style=flat-square&logo=githubpages&logoColor=white)](https://ll7098ll.github.io/seabom-patrol/)
 
-React 19 · Vite 7 · 한국어 UI · 별도 서버·지도 API 키 불필요
+[🌐 라이브 데모](https://ll7098ll.github.io/seabom-patrol/) · [✨ 핵심 기능](#-핵심-기능) · [🏗️ 아키텍처 & 흐름](#️-아키텍처-및-워크플로) · [📖 상세 문서](#-상세-안내-및-가이드)
 
-![도시 관찰 화면](docs/images/observation.png)
+</div>
+
+---
+
+## ✨ 핵심 기능
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="./docs/assets/icons/f1.svg" width="32" align="left" hspace="10" alt="다층 도시 데이터 지도 관찰" />
+      <strong>다층 도시 데이터 지도 관찰</strong><br/><br/>
+      새봄시의 1주 965건 도움 요청, 인구 분포, 주요 시설, 주민 이야기를 지도 위에 겹쳐 보며 근거를 수집합니다.
+    </td>
+    <td width="50%" valign="top">
+      <img src="./docs/assets/icons/f2.svg" width="32" align="left" hspace="10" alt="차량 도로 위 자유 배치 & 전담 구역 생성" />
+      <strong>차량 도로 위 자유 배치 & 전담 구역 생성</strong><br/><br/>
+      순찰차 10대를 실제 도로 구간에 배치하면 일방통행을 준수하는 전담 구역과 닫힌 순찰 코스가 자동 계산됩니다.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="./docs/assets/icons/f3.svg" width="32" align="left" hspace="10" alt="동일 조건 비교 시뮬레이션 & 재생 엔진" />
+      <strong>동일 조건 비교 시뮬레이션 & 재생 엔진</strong><br/><br/>
+      분산 배치와 집중 배치의 평균 도착 시간, p90, 긴급 대응률, 지원 출동 과정을 시간축으로 재생·비교합니다.
+    </td>
+    <td width="50%" valign="top">
+      <img src="./docs/assets/icons/f4.svg" width="32" align="left" hspace="10" alt="40개 수학적·정책적 무결성 자동 검증" />
+      <strong>40개 수학적·정책적 무결성 자동 검증</strong><br/><br/>
+      신고 시각 보존, 중복 배정 방지, 14개 레거시 해시 검증을 포함한 `npm run verify` 자동 테스트를 100% 통과합니다.
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🏗️ 아키텍처 및 워크플로
+
+<div align="center">
+
+![새봄시 순찰 실험실 Architecture & Workflow](./docs/assets/architecture.svg)
+
+</div>
+
+---
+
+## 📖 상세 안내 및 가이드
 
 ## 주요 기능
 
