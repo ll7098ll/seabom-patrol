@@ -9,7 +9,7 @@
 
 ![React](https://img.shields.io/badge/React-19_Vite_7-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Verify](https://img.shields.io/badge/Verify-40_Checks_Passed-059669?style=flat-square) ![Social](https://img.shields.io/badge/Social-데이터_기반_토의수업-0F766E?style=flat-square) [![License: MIT](https://img.shields.io/badge/License-MIT-0F766E?style=flat-square)](./LICENSE) [![Live Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-0F766E?style=flat-square&logo=githubpages&logoColor=white)](https://ll7098ll.github.io/seabom-patrol/)
 
-[🌐 라이브 데모](https://ll7098ll.github.io/seabom-patrol/) · [✨ 핵심 기능](#-핵심-기능) · [🏗️ 아키텍처 & 흐름](#️-아키텍처-및-워크플로) · [📖 상세 문서](#-상세-안내-및-가이드)
+[🌐 라이브 데모](https://ll7098ll.github.io/seabom-patrol/) · [✨ 핵심 기능](#-핵심-기능) · [🔄 아키텍처](#-아키텍처-및-워크플로) · [🚀 빠른 시작](#빠른-시작) · [📁 프로젝트 구조](#저장소-구성)
 
 </div>
 
@@ -39,14 +39,14 @@
     <td width="50%" valign="top">
       <img src="./docs/assets/icons/f4.svg" width="32" align="left" hspace="10" alt="40개 수학적·정책적 무결성 자동 검증" />
       <strong>40개 수학적·정책적 무결성 자동 검증</strong><br/><br/>
-      신고 시각 보존, 중복 배정 방지, 14개 레거시 해시 검증을 포함한 `npm run verify` 자동 테스트를 100% 통과합니다.
+      신고 시각 보존, 중복 배정 방지, 14개 레거시 해시 검증을 포함한 <code>npm run verify</code> 자동 테스트를 100% 통과합니다.
     </td>
   </tr>
 </table>
 
 ---
 
-## 🏗️ 아키텍처 및 워크플로
+## 🔄 아키텍처 및 워크플로
 
 <div align="center">
 
@@ -56,9 +56,7 @@
 
 ---
 
-## 📖 상세 안내 및 가이드
-
-## 주요 기능
+## 🗺️ 수업 활동 세부 기능
 
 - **도시 관찰:** 8개 자료를 겹쳐 보고 히트맵·점묘도·단계구분도로 수량 자료를 비교합니다. 도로 혼잡과 주민 이야기는 전용 표현으로 표시합니다.
 - **근거 수집:** 네 가지 관찰 미션을 따라 장소별 자료와 이유를 최대 16개까지 기록합니다.
